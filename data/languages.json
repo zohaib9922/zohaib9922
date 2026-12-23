@@ -1,11 +1,11 @@
 {
   "username": "zohaib9922",
-  "generated_at": "2026-12-22T14:06:03.555890Z",
+  "generated_at": "2026-12-23T13:51:51.265203Z",
   "repo_count": 38,
   "languages": [
     {
       "language": "PHP",
-      "bytes": 508751107,
+      "bytes": 508876224,
       "pct": 58.1
     },
     {
@@ -40,8 +40,8 @@
     },
     {
       "language": "Blade",
-      "bytes": 316650,
-      "pct": 0.0
+      "bytes": 636189,
+      "pct": 0.1
     },
     {
       "language": "Vue",
@@ -80,7 +80,7 @@
     },
     {
       "language": "Shell",
-      "bytes": 1467,
+      "bytes": 2336,
       "pct": 0.0
     },
     {
